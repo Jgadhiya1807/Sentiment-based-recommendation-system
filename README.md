@@ -34,3 +34,6 @@ This project combines **Sentiment Analysis** and **Recommendation Systems** to e
 - Sentiment classifiers achieved high precision/recall for positive reviews.
 - SMOTE improved detection of minority (negative) class.
 - User based model gave a lower RMSE when compared to item based model.
+
+## Note
+- Processed data files and generated model are under the pkl package. Can be used directly to integrate or create a new model.
